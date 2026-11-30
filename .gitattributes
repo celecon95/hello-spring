@@ -1,0 +1,12 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Windows scripts need CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Unix shell scripts must stay LF (mvnw breaks on Linux/macOS with CRLF)
+mvnw text eol=lf
+
+# Binary files
+*.jar binary
